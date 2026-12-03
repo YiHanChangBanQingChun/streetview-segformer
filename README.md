@@ -31,7 +31,12 @@ python -m unittest discover -s tests -v
 | 五类 | 1,200 | 500 | 89.39% |
 | Cityscapes 标准 19 类 | 2,975 | 500 | 63.97% |
 
-两行的类别定义和训练样本数不同，数字分别用于描述各自实验。MIT 适用于本项目原创代码。公开仓库不含街景影像、逐图预测或权重。
+两行的类别定义和训练样本数不同，数字分别用于描述各自实验。MIT 适用于本项目原创代码。仓库提供两份精简推理权重，街景影像与逐图预测在本地管理。权重用于非商业研究或评估，适用 [NVIDIA 上游许可](weights/LICENSE-NVIDIA.txt)与 [Cityscapes 数据条款](https://www.cityscapes-dataset.com/license/)。
+
+## 实验成果
+
+- [完整项目说明](README-full.md)
+- [五类与 19 类训练曲线、指标和推理权重](results/README.md)
 
 ## 参考资料
 
