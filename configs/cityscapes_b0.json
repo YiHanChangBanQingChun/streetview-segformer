@@ -1,0 +1,16 @@
+{
+  "num_classes": 5,
+  "data": "data/cityspaces",
+  "pretrained": "data/pretrained/mit-b0",
+  "device": "cuda",
+  "fp32": false,
+  "height": 384,
+  "crop_width": 512,
+  "train_limit": 1200,
+  "val_limit": null,
+  "batch": 2,
+  "epochs": 25,
+  "workers": 2,
+  "lr": 0.00006,
+  "seed": 42
+}

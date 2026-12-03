@@ -1,0 +1,4 @@
+transformers==4.57.3
+Pillow>=10
+numpy>=1.26
+matplotlib>=3.6
